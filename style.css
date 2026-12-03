@@ -1,0 +1,147 @@
+/* YYC Reno Ranking - editorial portfolio style: off-white, heavy tight headlines, thin rules, arrows */
+:root{--ink:#222222;--muted:#4d4d4d;--bg:#f8f8f7;--card:#ffffff;--line:#222222;--soft:#e4e4e1;--radius:0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Helvetica Neue","Inter","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px}
+img{max-width:100%;height:auto}
+a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #222;outline-offset:3px;box-shadow:0 0 0 6px #fff}
+.skip-link{position:absolute;left:-999px;top:0;background:#fff;color:#000;padding:.6rem 1rem;z-index:100}
+.skip-link:focus{left:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+
+/* header: small uppercase label row */
+header.site-header{background:var(--bg);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--ink);text-decoration:none;font-size:.95rem;text-transform:uppercase;letter-spacing:-.01em}
+.brand img{width:26px;height:26px}
+.site-header nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.site-header nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.78rem;text-transform:uppercase;letter-spacing:.02em}
+.site-header nav a:hover,.site-header nav a[aria-current="page"]{text-decoration:underline;text-decoration-thickness:2px}
+nav.breadcrumb{padding:14px 0;font-size:.75rem;text-transform:uppercase}
+nav.breadcrumb ol{list-style:none;display:flex;gap:8px;flex-wrap:wrap;margin:0;padding:0}
+nav.breadcrumb li+li::before{content:"/";margin-right:8px;color:var(--muted)}
+main section{margin:0 0 72px}
+
+/* hero: giant headline + arrow */
+.hero{position:relative;padding:36px 0 48px;border-bottom:1px solid var(--line)}
+.hero .eyebrow{margin:0 0 20px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+.hero h1{margin:0 0 28px;font-size:clamp(2.8rem,9vw,6.6rem);line-height:.92;font-weight:900;letter-spacing:-.055em;max-width:12ch}
+.hero h1::after{content:"\2198";display:block;text-align:right;font-size:.7em;line-height:1;margin-top:.1em;margin-right:.1em}
+.hero .intro{margin:0;font-size:1.05rem;max-width:720px}
+.hero .intro a{font-weight:700;text-decoration:underline;text-decoration-thickness:2px}
+
+h2{font-size:clamp(2rem,5vw,3.2rem);line-height:.98;font-weight:900;letter-spacing:-.05em;margin:0 0 24px;color:var(--ink)}
+h3{font-size:1.6rem;line-height:1.05;font-weight:900;letter-spacing:-.04em;margin:0 0 8px}
+h4{font-size:.75rem;margin:22px 0 8px;font-weight:800;text-transform:uppercase;letter-spacing:.03em;padding-top:12px;border-top:1px solid var(--line)}
+section>h2::before{content:"\2198";display:block;font-size:.5em;margin-bottom:12px}
+
+.panel{background:transparent;border:0;border-top:1px solid var(--line);padding:20px 0 0}
+.panel>ol,.panel>ul{margin-top:0}
+.disclosure{border:1px solid var(--line);background:#fff;padding:14px 18px;font-size:.92rem}
+blockquote{margin:16px 0 0;padding:0 0 0 18px;border-left:4px solid var(--ink);font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
+blockquote p{margin:0}
+
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:760px}
+caption{text-align:left;padding:14px 16px;font-size:.75rem;font-weight:700;text-transform:uppercase}
+th,td{padding:14px 16px;text-align:left;border-top:1px solid var(--line);vertical-align:top;font-size:.92rem}
+thead th{font-size:.72rem;text-transform:uppercase;letter-spacing:.02em;background:var(--ink);color:#fff;border-top:0}
+tbody th{font-weight:800;letter-spacing:-.02em;font-size:1rem}
+
+/* company cards */
+.company{background:#fff;border:1px solid var(--line);margin-bottom:28px}
+.company.featured{border-width:3px}
+.company-top{display:grid;grid-template-columns:auto 1fr auto;gap:20px;padding:24px;border-bottom:1px solid var(--line);align-items:start}
+.company-position{font-size:4rem;font-weight:900;letter-spacing:-.07em;line-height:.85}
+.best-for{margin:0;color:var(--muted);font-size:.92rem}
+.badge{display:inline-block;background:var(--ink);color:#fff;padding:3px 10px;font-size:.7rem;font-weight:800;text-transform:uppercase;letter-spacing:.03em;margin:0 0 8px}
+.scores{display:flex;gap:12px;flex-wrap:wrap}
+.editorial-score{border:2px solid var(--ink);padding:10px 14px;min-width:170px}
+.editorial-score .num{display:block;font-size:2.4rem;font-weight:900;letter-spacing:-.06em;line-height:1}
+.editorial-score .lbl{margin:4px 0 0;font-size:.7rem;color:var(--muted);text-transform:uppercase}
+.google-snapshot{border:1px dashed var(--muted);padding:10px 14px;min-width:170px;background:var(--bg)}
+.google-snapshot p{margin:0;font-size:.78rem;color:var(--muted)}
+.company-body{padding:4px 24px 26px}
+ul.trust-chips,ul.services-row{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0}
+ul.trust-chips li{border:1px solid var(--ink);padding:3px 12px;font-size:.85rem;border-radius:999px}
+ul.services-row li{background:var(--soft);padding:4px 10px;font-size:.85rem}
+ul.facts{margin:0;padding-left:18px}
+ul.facts li{margin-bottom:6px}
+.stated-tag{display:inline-block;border:1px solid var(--ink);font-size:.62rem;font-weight:800;padding:0 6px;margin-left:4px;vertical-align:middle;text-transform:uppercase;letter-spacing:.03em;background:#fff}
+.highlight-strip{background:var(--ink);color:#fff;padding:12px 16px;margin:20px 0;font-weight:600}
+.deep-dive{border:1px solid var(--line);background:var(--bg);padding:6px 20px 18px;margin-top:24px}
+.deep-dive .label{display:inline-block;margin:14px 0 0;font-size:.75rem;font-weight:800;text-transform:uppercase}
+
+.btn{display:inline-block;padding:12px 24px;font-weight:800;text-decoration:none;border:2px solid var(--ink);font-size:.82rem;text-transform:uppercase;letter-spacing:.02em}
+.btn-primary-cta{background:var(--ink);color:#fff}
+.btn-primary-cta:hover{background:#fff;color:var(--ink)}
+.btn-outline-cta{background:#fff;color:var(--ink)}
+.btn-outline-cta:hover{background:var(--ink);color:#fff}
+.cta-arrow{margin-left:8px}
+.card-cta{margin:20px 0 10px}
+details.sources{margin-top:12px;font-size:.88rem}
+details.sources summary{cursor:pointer;font-weight:700;text-transform:uppercase;font-size:.75rem}
+
+/* FAQ */
+.faq-item{border-top:1px solid var(--line)}
+.faq-item:last-of-type{border-bottom:1px solid var(--line)}
+.faq-item h3{margin:0;font-size:1.1rem;letter-spacing:-.02em}
+.faq-trigger{all:unset;box-sizing:border-box;display:flex;justify-content:space-between;gap:12px;width:100%;padding:18px 4px;cursor:pointer;font-weight:800;color:var(--ink)}
+.faq-trigger::after{content:"\2198";font-size:1.3rem;line-height:1;transition:transform .25s}
+.faq-trigger[aria-expanded="true"]::after{transform:rotate(180deg)}
+.faq-trigger:focus-visible{outline:3px solid #222;outline-offset:2px}
+.faq-answer{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s ease}
+.faq-answer .inner{overflow:hidden;padding:0 4px;opacity:0;transition:opacity .25s ease,padding .25s ease}
+.faq-answer.open{grid-template-rows:1fr}
+.faq-answer.open .inner{padding:0 4px 18px;opacity:1}
+.no-js .faq-answer{grid-template-rows:1fr}
+.no-js .faq-answer .inner{padding:0 4px 18px;opacity:1}
+.no-js .faq-trigger::after{content:""}
+
+.final-cta{background:var(--ink);color:#fff;padding:40px 32px}
+.final-cta h2{color:#fff}
+.final-cta .btn-primary-cta{background:#fff;color:var(--ink);border-color:#fff}
+.final-cta .btn-primary-cta:hover{background:var(--ink);color:#fff}
+.final-cta a:not(.btn){color:#fff}
+
+footer.site-footer{border-top:1px solid var(--line);padding:24px 0;margin-top:48px;font-size:.75rem;color:var(--muted)}
+footer ul{list-style:none;display:flex;gap:24px;padding:0;margin:0 0 12px;flex-wrap:wrap}
+footer a{color:var(--ink);font-weight:700;text-transform:uppercase}
+.notfound{text-align:left;padding:72px 28px}
+.notfound h1{font-size:clamp(3rem,10vw,7rem);line-height:.92;font-weight:900;letter-spacing:-.06em;margin:0 0 24px}
+
+@media (max-width:720px){.company-top{grid-template-columns:auto 1fr}.scores{grid-column:1/-1}.company-position{font-size:3rem}.wrap{padding:0 18px}.final-cta{padding:28px 20px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* ---- Light cards (hairline, thin type, outlined chips) ---- */
+.company{background:transparent;border:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:0}
+.company+.company{border-top:0}
+.company.featured{border:1px solid var(--line);border-width:1px;background:#fff;margin-bottom:0}
+.company-top{border-bottom:1px solid var(--line);padding:28px 0;gap:28px}
+.company.featured .company-top{padding:28px 24px}
+.company-position{font-size:1rem;font-weight:400;letter-spacing:0;line-height:1;align-self:start}
+.company-position::before{content:"("}
+.company-position::after{content:")"}
+.company h3{font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:400;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05}
+.best-for{font-size:.85rem}
+.badge{background:transparent;color:var(--ink);border:1px solid var(--ink);font-weight:400;padding:2px 10px}
+.editorial-score{border:1px solid var(--ink);padding:10px 14px}
+.editorial-score .num{font-size:2rem;font-weight:400;letter-spacing:-.04em}
+.google-snapshot{border:1px solid var(--soft);background:transparent}
+.company-body{padding:4px 0 30px}
+.company.featured .company-body{padding:4px 24px 30px}
+.company-body>p,.company-body>ul{max-width:760px}
+h4{font-weight:400;border-top:0;padding-top:0;margin-top:26px;color:var(--muted)}
+ul.trust-chips li,ul.services-row li{background:transparent;border:1px solid var(--ink);border-radius:2px;padding:3px 12px;font-size:.8rem}
+ul.services-row li{border-color:#8a8a86}
+.stated-tag{border-color:#8a8a86;color:var(--muted);font-weight:400}
+.highlight-strip{background:transparent;color:var(--ink);border-left:3px solid var(--ink);padding:4px 0 4px 14px;font-weight:400;margin:24px 0}
+.deep-dive{background:var(--ink);color:#fff;border:0;padding:8px 24px 24px}
+.deep-dive h4{color:#c9c9c5}
+.deep-dive .label{color:#fff;font-weight:400;border:1px solid #fff;padding:2px 10px}
+.btn{font-weight:400}
+.btn-primary-cta{border-radius:2px}
+.btn-outline-cta{background:transparent;border-radius:2px}
+details.sources summary{font-weight:400}
